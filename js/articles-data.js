@@ -1,5 +1,13 @@
 const articlesData = [
   {
+    title: "Did Stress Give My Mother Osteoporosis?",
+    excerpt: "Years of stress can leave marks not only on the mind but also on bones.",
+    slug: "osteoporosis",
+    mediumUrl: "https://medium.com/write-your-world/did-stress-give-my-mother-osteoporosis-ae62af6856db",
+    date: "2026-11-01",
+    thumbnail: "Images/articles/osteoporosis.jpg"
+  },
+  {
     title: "Is Happiness the Goal? I Doubt.",
     excerpt: "Achieving more doesn’t make us happier. Knowing when enough is enough probably does.",
     slug: "happiness",

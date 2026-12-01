@@ -1,6 +1,13 @@
 const searchData = [
     {
         type: "article",
+        title: "Did Stress Give My Mother Osteoporosis?",
+        description: "Years of stress can leave marks not only on the mind but also on bones.",
+        url: "/htmls/osteoporosis.html",
+        keywords: "stress osteoporosis mental health"
+    },
+    {
+        type: "article",
         title: "Is Happiness the Goal? I Doubt.",
         description: "Achieving more doesn’t make us happier. Knowing when enough is enough probably does.",
         url: "/htmls/happiness.html",
@@ -200,12 +207,12 @@ const searchData = [
     //     author: "Elif Shafak",
     //     url: "/books/the-forty-rules-of-love.html"
     // },
-    // {
-    //     type: "book",
-    //     title: "Kin",
-    //     author: "Tayari Jones",
-    //     url: "/books/kin.html"
-    // },
+    {
+        type: "book",
+        title: "Kin",
+        author: "Tayari Jones",
+        url: "/books/kin.html"
+    },
     // {
     //     type: "book",
     //     title: "Beartown",

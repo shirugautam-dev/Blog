@@ -3,6 +3,22 @@
 const books = [
   {
     type: "book",
+    url: "/books/kin.html",
+    slug: "kin",
+    mediumUrl: "https://medium.com/story-lamp-reviews/kin-a-fiction-by-tayari-jones-916dd81a8c69",
+    title: "Kin",
+    author: "Tayari Jones",
+    genre: "Fiction",
+    categories: ["Fiction"],
+    published: 2026,
+    pages: 368,
+    reviewed: "28 Nov 2026",
+    teaser: "A story of friendship, racism and self-discovery that moved me in parts but didn’t deliver the ending that I hoped for.",
+    quote: '"The world wanted so much from me. Love required so much betrayal. Sometimes of myself. Oftentimes, everyone with a heart ended up devastated.”',
+    coverImage: "https://covers.openlibrary.org/b/isbn/9780525659181.jpg"
+  },
+  {
+    type: "book",
     url: "/books/the-answer-is-no.html",
     slug: "the-answer-is-no",
     mediumUrl: "https://medium.com/story-lamp-reviews/the-answer-is-no-a-novella-by-fredrik-backman-ecf7a8b782bd",
