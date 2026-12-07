@@ -261,6 +261,12 @@ const searchData = [
         author: "Jon Ronson",
         url: "/books/the-castle.html"
     },
+    {
+        type: "book",
+        title: "You With The Sad Eyes",
+        author: "Christina Applegate",
+        url: "/books/you-with-the-sad-eyes.html"
+    }
 
 
 ];

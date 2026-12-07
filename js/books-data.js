@@ -3,6 +3,22 @@
 const books = [
   {
     type: "book",
+    url: "/books/you-with-the-sad-eyes.html",
+    slug: "you-with-the-sad-eyes",
+    mediumUrl: "https://medium.com/story-lamp-reviews/you-with-the-sad-eyes-a-memoir-by-christina-applegate-e8cfce15f2c4",
+    title: "You With The Sad Eyes",
+    author: "Christina Applegate",
+    genre: "Memoir",
+    categories: ["Memoir", "Non-Fiction"],
+    published: 2026,
+    pages: 304,
+    reviewed: "07 Dec 2026",
+    teaser: "A deeply personal story, an honest account of trauma, hurt and heartbreak. But the memoir itself struggles to find its rhythm.",
+    quote: '"We are all the products of stories we tell about ourselves, stories pieced together from what we know is true and often from stories we wish were true, and of course the ones we wish weren’t.”',
+    coverImage: "https://covers.openlibrary.org/b/isbn/9781035440320.jpg"
+  },
+  {
+    type: "book",
     url: "/books/kin.html",
     slug: "kin",
     mediumUrl: "https://medium.com/story-lamp-reviews/kin-a-fiction-by-tayari-jones-916dd81a8c69",
@@ -79,21 +95,6 @@ const books = [
   //   teaser: "A great storyteller. Her insights are timeless and relatable across cultures.",
   //   quote: '"Do not chase love outside—discover and remove the walls within your own heart."',
   //   coverImage: "https://covers.openlibrary.org/b/isbn/9780241972939.jpg"
-  // },
-  // {
-  //   type: "book",
-  //   url: "/books/kin.html",
-  //   slug: "kin",
-  //   title: "Kin",
-  //   author: "Tayari Jones",
-  //   genre: "Fiction",
-  //   categories: ["Fiction"],
-  //   published: 2026,
-  //   pages: 368,
-  //   reviewed: "13 Sep 2026",
-  //   teaser: "This is a story of friendship, racism, inequality and self-discovery.",
-  //   quote: '“The world wanted so much from me. Love required so much betrayal. Sometimes of myself. Oftentimes, everyone with a heart ended up devastated."',
-  //   coverImage: "https://covers.openlibrary.org/b/isbn/9780525659181.jpg"
   // },
   // {
   //   type: "book",
